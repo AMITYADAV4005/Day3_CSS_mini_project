@@ -1,0 +1,53 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+
+
+
+.box1{
+	background: url("boat.jpg");
+	width:450px;
+    height:315px;
+    background-size: cover;
+    border:2px solid black;
+    margin: auto;
+}
+
+
+.box2{
+	background-color: black;
+	width: 450px;
+	height: 380px;
+	color: white;
+	padding: 30px;
+	border:2px solid black;
+	margin: auto;
+}
+
+
+.p1{
+	font-size: 20px;
+	font-weight: bold;
+	color: gray;
+}
+
+.p2{
+	font-size: 30px;
+	font-weight: bold;
+	margin-top: 30px;
+}
+
+.p3{
+	color: gray;
+	margin-top: 30px;
+}
+
+.p4{
+	font-size: 25px;
+	font-weight: bold;
+	color: blueviolet;
+	margin-top: 30px;
+}
